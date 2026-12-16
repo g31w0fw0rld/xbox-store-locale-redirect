@@ -34,7 +34,7 @@ Userscript that redirects the Xbox Store to your country/language and adds wishl
 - The selector offers **21 curated locales** (language + country together), so you can only choose combinations the store actually supports. `Auto` means "do not redirect" and leaves the store's own behaviour alone.
 - On xbox.com the locale is the **first path segment**, so the script rewrites that part of the URL — `/en-us/` becomes whatever you picked — and leaves the rest, query parameters included, untouched.
 - The redirect uses a **replace, not a new navigation**, so it leaves no extra history entry and the Back button behaves normally instead of bouncing you forward again.
-- A stale or malformed saved locale is **detected and cleared** rather than used, which is what stops a bad value from redirecting in a loop.
+- A stale or malformed saved locale is **detected and cleared** rather than used, which is what stops a bad value from redirecting in a loop. And if the store sends the page back to another locale right after a redirect, the script **does not insist for a few seconds** and leaves a warning in the console instead, so a page that does not accept that locale cannot get stuck reloading either.
 - The choice is kept in a **cookie on `.xbox.com`**, so it holds across the whole store rather than just the tab you set it in.
 - **Apply** saves your choice and redirects right away, wishlist included.
 
@@ -74,7 +74,7 @@ Userscript that redirects the Xbox Store to your country/language and adds wishl
 - El selector ofrece **21 locales curados** (idioma y país juntos), así que solo puedes elegir combinaciones que la tienda realmente soporta. `Auto` significa "no redirigir" y deja el comportamiento propio de la tienda.
 - En xbox.com el locale es el **primer segmento de la ruta**, así que el script reescribe esa parte de la URL —el `/es-mx/` pasa a ser el que hayas elegido— y deja el resto, parámetros incluidos, tal cual.
 - La redirección usa un **reemplazo, no una navegación nueva**, así que no deja una entrada extra en el historial y el botón Atrás se comporta con normalidad en vez de devolverte hacia delante.
-- Un locale guardado obsoleto o mal formado se **detecta y se borra** en vez de usarse, que es lo que evita que un valor malo redirija en bucle.
+- Un locale guardado obsoleto o mal formado se **detecta y se borra** en vez de usarse, que es lo que evita que un valor malo redirija en bucle. Y si la tienda devuelve la página a otro locale justo después de redirigir, el script **no insiste durante unos segundos** y deja un aviso en la consola, así que una página que no acepte ese locale tampoco se queda recargándose sin fin.
 - La elección se guarda en una **cookie de `.xbox.com`**, así que vale para toda la tienda y no solo para la pestaña donde la pusiste.
 - **Aplicar** guarda tu elección y redirige al momento, lista de deseos incluida.
 

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Xbox Store Locale Redirect
 // @namespace    https://xbox.com/
-// @version      2.7.4
+// @version      2.7.5
 // @description  Region switch and wishlist tools for the Xbox Store. Xbox picks your region for you, so you cannot see what something costs elsewhere, and the wishlist arrives unsortable and unfiltered. Pick one of 21 locales and the whole store follows —catalog, searches, game pages— while the wishlist gains sorting, filters and a shareable link. It rewrites the URL and never touches your account. The rest is in "Learn more" and in the repository.
 // @icon         data:image/png;base64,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
 // @author       g31w0fw0rld
@@ -10,6 +10,7 @@
 // @downloadURL  https://github.com/g31w0fw0rld/xbox-store-locale-redirect/raw/main/xbox-store-locale-redirect.user.js
 // @updateURL    https://github.com/g31w0fw0rld/xbox-store-locale-redirect/raw/main/xbox-store-locale-redirect.user.js
 // @grant        none
+// @noframes
 // ==/UserScript==
 
 (function () {
@@ -27,6 +28,10 @@
     // cubierta (p. ej. /games/browse) no había carga que disparara la inyección.
     // Con el script ya dentro, el hook de history de watchSpaNav() está puesto
     // cuando ocurre esa navegación y la ficha se atiende al vuelo.
+    //
+    // @noframes: nada de lo que hace tiene sentido dentro de un iframe, y la
+    // redirección ahí haría daño: cambiaría el locale de cualquier frame de
+    // www.xbox.com cuya ruta lo lleve.
     const WISHLIST_PATH_REGEX = /\/wishlist(?:\/|$)/i;
     const STORE_PATH_REGEX = /\/games\/store\//i;
     function isWishlist() { return WISHLIST_PATH_REGEX.test(location.pathname); }
@@ -70,7 +75,7 @@
                 '– El selector ofrece 21 locales curados, solo combinaciones que la tienda soporta de verdad.',
                 '– En xbox.com el locale es el primer segmento de la ruta (/es-mx/), así que el script reescribe esa parte de la URL y deja el resto —incluidos los parámetros— tal cual.',
                 '– Usa un reemplazo en vez de una navegación nueva, así que no deja entrada extra en el historial y el botón Atrás se comporta con normalidad.',
-                '– Un locale guardado inválido se borra en vez de usarse, para no entrar en bucles de redirección.',
+                '– Un locale guardado inválido se borra en vez de usarse, para no entrar en bucles de redirección. Y si la tienda te devuelve a otro locale justo después de redirigir, el script no insiste durante unos segundos: así una página que no acepte ese locale tampoco se queda recargándose sin fin.',
                 '– "Aplicar" guarda tu elección y redirige al momento, lista de deseos incluida.',
                 '• Herramientas en tu lista de deseos:',
                 '– Ordenar: por fecha de agregado, nombre, precio o descuento, con un botón ↑/↓ para ascendente o descendente.',
@@ -85,7 +90,7 @@
                 '– Al saltar de una ficha a otra sin recargar, lo que hay en pantalla tarda un momento en cambiar; hasta que el juego pintado coincide con el de la dirección no se pone nada, para no mezclar la plataforma de un juego con el nombre de otro.',
                 '– El script se carga en toda la tienda para enterarse de esos saltos vengan de donde vengan (del catálogo, de una búsqueda), porque Xbox cambia de página sin recargar y así los botones salen sin tener que recargar tú. Fuera de las fichas y de la lista de deseos no pinta nada: lo único que hace en el resto de la tienda es la redirección de región.',
                 '– GG.deals se abre ya filtrado por el DRM de Microsoft Store, igual que los scripts de Steam, GOG y Epic hacen con el suyo, y sin el mínimo de valoración que trae por defecto y que esconde parte de las ofertas.',
-                '– Al nombre se le quita el "(PC)" que Microsoft cuelga cuando el mismo juego tiene ficha de PC y de consola, porque no es parte del título y ninguna de las dos webs lo lleva.',
+                '– Al nombre se le quita el "(PC)" o el "- Windows" que Microsoft le cuelga cuando el mismo juego tiene ficha de PC y de consola, porque no es parte del título y ninguna de las dos webs lo lleva.',
                 '– GG.deals recibe el título completo, con su edición (y sin acentos, porque translitera su índice); PCGamingWiki recibe el juego en sí: sin sufijos de empaquetado (Standard, Deluxe, Premium…) y, en un DLC o una edición, por su juego base, que Microsoft publica como el grupo de producto que comparten todos los SKU de un mismo juego. Ese grupo solo se usa si de verdad aparece dentro del título: a veces es un nombre interno ("Boost" en Devil May Cry 5 Special Edition) y buscar eso sería peor que no tocar nada. Los que sí son lanzamientos aparte (Definitive, Anniversary, Special, Remastered) se dejan tal cual.',
                 'La preferencia de país/idioma se guarda en una cookie de xbox.com, para que valga en toda la tienda y no solo en la pestaña actual; el resto va en localStorage. La única petición externa es al catálogo público de Microsoft, para saber el nombre en inglés del juego que estás viendo: se manda solo el código de producto de la URL, sin cookies ni sesión, y la respuesta se guarda en localStorage. No se envía nada a terceros ni al autor.'
             ]
@@ -117,7 +122,7 @@
                 '– The selector offers 21 curated locales, only combinations the store actually supports.',
                 '– On xbox.com the locale is the first path segment (/en-us/), so the script rewrites that part of the URL and leaves the rest —query parameters included— untouched.',
                 '– It uses a replace rather than a new navigation, so it leaves no extra history entry and the Back button behaves normally.',
-                '– An invalid saved locale is cleared instead of used, so a bad value cannot cause a redirect loop.',
+                '– An invalid saved locale is cleared instead of used, so a bad value cannot cause a redirect loop. And if the store sends you back to another locale right after a redirect, the script does not insist for a few seconds, so a page that does not accept that locale cannot get stuck reloading either.',
                 '– "Apply" saves your choice and redirects right away, wishlist included.',
                 '• Wishlist tools:',
                 '– Sort: by date added, name, price or discount, with an ↑/↓ button for ascending or descending.',
@@ -132,7 +137,7 @@
                 '– When you jump between pages without reloading, what is on screen takes a moment to change; nothing is added until the game on screen matches the one in the address, so one game\'s platform is never paired with another\'s name.',
                 '– The script loads across the whole store so it catches those jumps wherever they come from (the catalog, a search), because Xbox changes page without reloading and this way the buttons show up with no reload needed. Outside game pages and the wishlist it draws nothing: the only thing it does elsewhere in the store is the region redirect.',
                 '– GG.deals opens already filtered to the Microsoft Store DRM, the same way the Steam, GOG and Epic scripts do with theirs, and without the default minimum store rating that hides part of the deals.',
-                '– The "(PC)" that Microsoft hangs on the name when the same game has both a PC and a console page is dropped, since it is not part of the title and neither destination carries it.',
+                '– The "(PC)" or "- Windows" that Microsoft hangs on the name when the same game has both a PC and a console page is dropped, since it is not part of the title and neither destination carries it.',
                 '– GG.deals gets the full title, edition included (and without accents, since it transliterates its index); PCGamingWiki gets the game itself: without packaging suffixes (Standard, Deluxe, Premium…) and, on a DLC or an edition, by its base game, which Microsoft publishes as the product group shared by every SKU of one game. That group is only used when it really appears inside the title: sometimes it is an internal name ("Boost" for Devil May Cry 5 Special Edition) and searching for it would be worse than doing nothing. Genuinely separate releases (Definitive, Anniversary, Special, Remastered) are left alone.',
                 'The country/language preference is stored in an xbox.com cookie, so it holds across the whole store and not just the current tab; the rest goes in localStorage. The only external request goes to Microsoft\'s public catalog, to learn the English name of the game you are looking at: it sends just the product code from the URL, with no cookies or session, and the answer is kept in localStorage. Nothing is sent to third parties or to the author.'
             ]
@@ -164,7 +169,7 @@
                 '– Das Auswahlmenü bietet 21 kuratierte Gebietsschemata, nur Kombinationen, die der Store wirklich unterstützt.',
                 '– Auf xbox.com ist das Gebietsschema das erste Pfadsegment (/de-de/), also schreibt das Skript genau diesen Teil der URL um und lässt den Rest – Abfrageparameter eingeschlossen – unangetastet.',
                 '– Es ersetzt den Eintrag, statt neu zu navigieren, hinterlässt also keinen zusätzlichen Verlaufseintrag, und die Zurück-Schaltfläche verhält sich normal.',
-                '– Ein ungültig gespeichertes Gebietsschema wird gelöscht statt verwendet, damit ein falscher Wert keine Weiterleitungsschleife auslösen kann.',
+                '– Ein ungültig gespeichertes Gebietsschema wird gelöscht statt verwendet, damit ein falscher Wert keine Weiterleitungsschleife auslösen kann. Und schickt dich der Store direkt nach einer Weiterleitung zu einem anderen Gebietsschema zurück, versucht das Skript es ein paar Sekunden lang nicht erneut: So lädt auch eine Seite, die dieses Gebietsschema nicht annimmt, nicht endlos neu.',
                 '– „Anwenden“ speichert deine Wahl und leitet sofort weiter, Wunschliste eingeschlossen.',
                 '• Werkzeuge auf der Wunschliste:',
                 '– Sortieren: nach Hinzufügedatum, Name, Preis oder Rabatt, mit einer ↑/↓-Schaltfläche für auf- oder absteigend.',
@@ -179,7 +184,7 @@
                 '– Beim Springen von einer Seite zur nächsten ohne Neuladen braucht das, was auf dem Bildschirm steht, einen Moment; solange das angezeigte Spiel nicht dem in der Adresse entspricht, wird nichts gesetzt, damit nie die Plattform des einen Spiels mit dem Namen eines anderen zusammenkommt.',
                 '– Das Skript lädt im ganzen Store, um diese Sprünge mitzubekommen, woher sie auch kommen (aus dem Katalog, aus einer Suche), denn Xbox wechselt die Seite ohne Neuladen und so erscheinen die Schaltflächen, ohne dass du neu laden musst. Außerhalb der Spielseiten und der Wunschliste zeichnet es nichts: das Einzige, was es im übrigen Store tut, ist die Regionsweiterleitung.',
                 '– GG.deals öffnet sich bereits auf das DRM des Microsoft Store gefiltert, genauso wie es die Skripte für Steam, GOG und Epic mit ihrem tun, und ohne die standardmäßige Mindestbewertung, die einen Teil der Angebote verbirgt.',
-                '– Das „(PC)“, das Microsoft an den Namen hängt, wenn dasselbe Spiel eine PC- und eine Konsolenseite hat, wird entfernt, da es nicht zum Titel gehört und keines der beiden Ziele es führt.',
+                '– Das „(PC)“ oder „- Windows“, das Microsoft an den Namen hängt, wenn dasselbe Spiel eine PC- und eine Konsolenseite hat, wird entfernt, da es nicht zum Titel gehört und keines der beiden Ziele es führt.',
                 '– GG.deals bekommt den vollen Titel samt Edition (und ohne Akzente, da der Index transliteriert wird); PCGamingWiki bekommt das Spiel selbst: ohne Verpackungs-Zusätze (Standard, Deluxe, Premium…) und bei einem DLC oder einer Edition den Namen des Hauptspiels, den Microsoft als Produktgruppe aller SKUs eines Spiels veröffentlicht. Diese Gruppe wird nur verwendet, wenn sie wirklich im Titel vorkommt: manchmal ist es ein interner Name ("Boost" bei Devil May Cry 5 Special Edition), und danach zu suchen wäre schlechter als gar nichts. Echte eigenständige Veröffentlichungen (Definitive, Anniversary, Special, Remastered) bleiben unangetastet.',
                 'Die Länder-/Sprachwahl wird in einem Cookie von xbox.com gespeichert, damit sie im ganzen Store gilt und nicht nur im aktuellen Tab; der Rest landet im localStorage. Die einzige externe Anfrage geht an den öffentlichen Katalog von Microsoft, um den englischen Namen des Spiels zu erfahren, das du gerade ansiehst: gesendet wird nur die Produktkennung aus der URL, ohne Cookies und ohne Sitzung, und die Antwort wird im localStorage abgelegt. An Dritte oder an den Autor wird nichts gesendet.'
             ]
@@ -211,7 +216,7 @@
                 '– Le sélecteur propose 21 paramètres régionaux sélectionnés, uniquement des combinaisons réellement prises en charge par la boutique.',
                 '– Sur xbox.com, les paramètres régionaux forment le premier segment du chemin (/fr-fr/) : le script réécrit cette partie de l’URL et laisse le reste — paramètres de requête compris — tel quel.',
                 '– Il utilise un remplacement plutôt qu’une nouvelle navigation : aucune entrée supplémentaire dans l’historique et le bouton Retour se comporte normalement.',
-                '– Une valeur enregistrée invalide est effacée au lieu d’être utilisée, pour éviter les boucles de redirection.',
+                '– Une valeur enregistrée invalide est effacée au lieu d’être utilisée, pour éviter les boucles de redirection. Et si la boutique vous renvoie vers d’autres paramètres régionaux juste après une redirection, le script n’insiste pas pendant quelques secondes : une page qui ne les accepte pas ne se recharge donc pas non plus sans fin.',
                 '– « Appliquer » enregistre votre choix et redirige immédiatement, liste de souhaits comprise.',
                 '• Outils sur votre liste de souhaits :',
                 '– Trier : par date d’ajout, nom, prix ou remise, avec un bouton ↑/↓ pour l’ordre croissant ou décroissant.',
@@ -226,7 +231,7 @@
                 '– En passant d’une fiche à l’autre sans recharger, ce qui est à l’écran met un instant à changer ; tant que le jeu affiché ne correspond pas à celui de l’adresse, rien n’est ajouté, pour ne jamais associer la plateforme d’un jeu au nom d’un autre.',
                 '– Le script se charge sur toute la boutique afin de repérer ces sauts d’où qu’ils viennent (du catalogue, d’une recherche), car Xbox change de page sans recharger et les boutons apparaissent ainsi sans que vous ayez à recharger. En dehors des fiches et de la liste de souhaits, il n’affiche rien : la seule chose qu’il fait ailleurs dans la boutique, c’est la redirection de région.',
                 '– GG.deals s’ouvre déjà filtré sur le DRM du Microsoft Store, comme le font les scripts Steam, GOG et Epic avec le leur, et sans la note minimale de boutique appliquée par défaut qui masque une partie des offres.',
-                '– Le « (PC) » que Microsoft accole au nom lorsque le même jeu a une fiche PC et une fiche console est retiré, car il ne fait pas partie du titre et aucune des deux destinations ne le porte.',
+                '– Le « (PC) » ou le « - Windows » que Microsoft accole au nom lorsque le même jeu a une fiche PC et une fiche console est retiré, car il ne fait pas partie du titre et aucune des deux destinations ne le porte.',
                 '– GG.deals reçoit le titre complet, édition comprise (et sans accents, puisqu\'il translittère son index) ; PCGamingWiki reçoit le jeu lui-même : sans suffixe d\'édition (Standard, Deluxe, Premium…) et, pour un DLC ou une édition, par son jeu de base, que Microsoft publie comme le groupe de produit partagé par tous les SKU d\'un même jeu. Ce groupe n\'est utilisé que s\'il figure réellement dans le titre : c\'est parfois un nom interne ("Boost" pour Devil May Cry 5 Special Edition) et le chercher serait pire que de ne rien faire. Les vraies sorties distinctes (Definitive, Anniversary, Special, Remastered) sont laissées telles quelles.',
                 'La préférence de pays et de langue est stockée dans un cookie de xbox.com, pour qu’elle vaille sur toute la boutique et pas seulement dans l’onglet en cours ; le reste passe par localStorage. La seule requête externe va au catalogue public de Microsoft, afin de connaître le nom anglais du jeu que vous consultez : seul l’identifiant de produit présent dans l’URL est envoyé, sans cookies ni session, et la réponse est conservée dans localStorage. Rien n’est envoyé à des tiers ni à l’auteur.'
             ]
@@ -258,7 +263,7 @@
                 '– Il selettore offre 21 impostazioni internazionali selezionate, solo combinazioni davvero supportate dal negozio.',
                 '– Su xbox.com le impostazioni internazionali sono il primo segmento del percorso (/it-it/), quindi lo script riscrive quella parte dell’URL e lascia il resto — parametri inclusi — così com’è.',
                 '– Usa una sostituzione anziché una nuova navigazione, quindi non lascia voci extra nella cronologia e il pulsante Indietro si comporta normalmente.',
-                '– Un valore salvato non valido viene cancellato anziché usato, per non entrare in cicli di reindirizzamento.',
+                '– Un valore salvato non valido viene cancellato anziché usato, per non entrare in cicli di reindirizzamento. E se il negozio ti rimanda ad altre impostazioni internazionali subito dopo un reindirizzamento, lo script non insiste per qualche secondo: così anche una pagina che non le accetta non resta a ricaricarsi all’infinito.',
                 '– «Applica» salva la tua scelta e reindirizza subito, lista dei desideri inclusa.',
                 '• Strumenti nella lista dei desideri:',
                 '– Ordina: per data di aggiunta, nome, prezzo o sconto, con un pulsante ↑/↓ per crescente o decrescente.',
@@ -273,7 +278,7 @@
                 '– Saltando da una scheda all’altra senza ricaricare, ciò che è a schermo impiega un attimo a cambiare; finché il gioco mostrato non coincide con quello dell’indirizzo non viene messo nulla, per non accoppiare mai la piattaforma di un gioco con il nome di un altro.',
                 '– Lo script si carica su tutto il negozio per accorgersi di quei salti da qualunque parte arrivino (dal catalogo, da una ricerca), perché Xbox cambia pagina senza ricaricare e così i pulsanti compaiono senza che tu debba ricaricare. Fuori dalle schede e dalla lista dei desideri non disegna nulla: l’unica cosa che fa nel resto del negozio è il reindirizzamento di regione.',
                 '– GG.deals si apre già filtrato sul DRM del Microsoft Store, come fanno gli script di Steam, GOG ed Epic con il proprio, e senza la valutazione minima applicata per impostazione predefinita che nasconde parte delle offerte.',
-                '– Il «(PC)» che Microsoft appiccica al nome quando lo stesso gioco ha una scheda PC e una console viene tolto, perché non fa parte del titolo e nessuna delle due destinazioni lo riporta.',
+                '– Il «(PC)» o il «- Windows» che Microsoft appiccica al nome quando lo stesso gioco ha una scheda PC e una console viene tolto, perché non fa parte del titolo e nessuna delle due destinazioni lo riporta.',
                 '– GG.deals riceve il titolo completo, edizione inclusa (e senza accenti, perché traslittera il suo indice); PCGamingWiki riceve il gioco vero e proprio: senza suffissi di edizione (Standard, Deluxe, Premium…) e, per un DLC o un\'edizione, tramite il gioco base, che Microsoft pubblica come gruppo di prodotto condiviso da tutti gli SKU di uno stesso gioco. Quel gruppo si usa solo se compare davvero nel titolo: a volte è un nome interno ("Boost" per Devil May Cry 5 Special Edition) e cercarlo sarebbe peggio che non fare nulla. Le uscite realmente separate (Definitive, Anniversary, Special, Remastered) restano intatte.',
                 'La preferenza di paese e lingua è salvata in un cookie di xbox.com, perché valga in tutto il negozio e non solo nella scheda corrente; il resto va in localStorage. L’unica richiesta esterna è al catalogo pubblico di Microsoft, per sapere il nome inglese del gioco che stai guardando: si manda solo il codice di prodotto dell’URL, senza cookie né sessione, e la risposta viene salvata in localStorage. Non si invia nulla a terzi né all’autore.'
             ]
@@ -305,7 +310,7 @@
                 '– De keuzelijst biedt 21 zorgvuldig gekozen landinstellingen, alleen combinaties die de winkel echt ondersteunt.',
                 '– Op xbox.com is de landinstelling het eerste padsegment (/nl-nl/), dus het script herschrijft dat deel van de URL en laat de rest — queryparameters inbegrepen — ongemoeid.',
                 '– Het gebruikt een vervanging in plaats van een nieuwe navigatie, dus er komt geen extra item in de geschiedenis en de Terug-knop gedraagt zich normaal.',
-                '– Een ongeldig opgeslagen landinstelling wordt gewist in plaats van gebruikt, zodat een verkeerde waarde geen omleidingslus kan veroorzaken.',
+                '– Een ongeldig opgeslagen landinstelling wordt gewist in plaats van gebruikt, zodat een verkeerde waarde geen omleidingslus kan veroorzaken. En stuurt de winkel je vlak na een omleiding terug naar een andere landinstelling, dan dringt het script een paar seconden niet aan: zo blijft ook een pagina die die landinstelling niet accepteert niet eindeloos herladen.',
                 '– "Toepassen" slaat je keuze op en leidt meteen om, verlanglijst inbegrepen.',
                 '• Hulpmiddelen op je verlanglijst:',
                 '– Sorteren: op datum van toevoegen, naam, prijs of korting, met een ↑/↓-knop voor oplopend of aflopend.',
@@ -320,7 +325,7 @@
                 '– Als je zonder herladen van de ene pagina naar de andere springt, duurt het even voor wat op het scherm staat verandert; zolang het getoonde spel niet overeenkomt met dat in het adres wordt er niets geplaatst, zodat het platform van het ene spel nooit met de naam van een ander wordt gecombineerd.',
                 '– Het script laadt in de hele winkel om die sprongen op te merken waar ze ook vandaan komen (uit de catalogus, uit een zoekopdracht), want Xbox wisselt van pagina zonder te herladen en zo verschijnen de knoppen zonder dat jij hoeft te herladen. Buiten de gamepagina’s en de verlanglijst tekent het niets: het enige wat het elders in de winkel doet is de regio-omleiding.',
                 '– GG.deals opent al gefilterd op het DRM van de Microsoft Store, net zoals de scripts voor Steam, GOG en Epic dat met het hunne doen, en zonder de standaard minimale winkelbeoordeling die een deel van de aanbiedingen verbergt.',
-                '– De "(PC)" die Microsoft aan de naam hangt wanneer hetzelfde spel zowel een pc- als een consolepagina heeft, wordt weggehaald, want die hoort niet bij de titel en geen van beide bestemmingen voert hem.',
+                '– De "(PC)" of "- Windows" die Microsoft aan de naam hangt wanneer hetzelfde spel zowel een pc- als een consolepagina heeft, wordt weggehaald, want die hoort niet bij de titel en geen van beide bestemmingen voert hem.',
                 '– GG.deals krijgt de volledige titel, editie inbegrepen (en zonder accenten, omdat het zijn index translitereert); PCGamingWiki krijgt het spel zelf: zonder verpakkingssuffixen (Standard, Deluxe, Premium…) en, bij een DLC of editie, via het basisspel, dat Microsoft publiceert als de productgroep die alle SKU\'s van één spel delen. Die groep wordt alleen gebruikt als hij echt in de titel voorkomt: soms is het een interne naam ("Boost" bij Devil May Cry 5 Special Edition) en daarop zoeken zou slechter zijn dan niets doen. Echt losse uitgaven (Definitive, Anniversary, Special, Remastered) blijven ongemoeid.',
                 'De land-/taalvoorkeur wordt bewaard in een cookie van xbox.com, zodat die voor de hele winkel geldt en niet alleen voor het huidige tabblad; de rest gaat naar localStorage. Het enige externe verzoek gaat naar de openbare catalogus van Microsoft, om de Engelse naam te weten te komen van het spel dat je bekijkt: alleen de productcode uit de URL wordt verstuurd, zonder cookies of sessie, en het antwoord wordt in localStorage bewaard. Er wordt niets naar derden of naar de auteur gestuurd.'
             ]
@@ -352,7 +357,7 @@
                 '– O seletor oferece 21 regiões escolhidas a dedo, apenas combinações que a loja suporta mesmo.',
                 '– Em xbox.com a região é o primeiro segmento do caminho (/pt-pt/), pelo que o script reescreve essa parte do URL e deixa o resto — incluindo os parâmetros — tal como está.',
                 '– Usa uma substituição em vez de uma navegação nova, por isso não deixa entradas extra no histórico e o botão Retroceder comporta-se normalmente.',
-                '– Uma região guardada inválida é apagada em vez de usada, para não entrar em ciclos de redirecionamento.',
+                '– Uma região guardada inválida é apagada em vez de usada, para não entrar em ciclos de redirecionamento. E se, logo a seguir a um redirecionamento, a loja o mandar de volta para outra região, o script não insiste durante alguns segundos: assim, uma página que não aceite essa região também não fica a recarregar sem fim.',
                 '– "Aplicar" guarda a sua escolha e redireciona de imediato, lista de desejos incluída.',
                 '• Ferramentas na sua lista de desejos:',
                 '– Ordenar: por data de adição, nome, preço ou desconto, com um botão ↑/↓ para ascendente ou descendente.',
@@ -367,7 +372,7 @@
                 '– Ao saltar de uma ficha para outra sem recarregar, o que está no ecrã demora um momento a mudar; enquanto o jogo apresentado não coincidir com o do endereço não é colocado nada, para nunca juntar a plataforma de um jogo com o nome de outro.',
                 '– O script carrega em toda a loja para dar conta desses saltos venham de onde vierem (do catálogo, de uma pesquisa), porque a Xbox muda de página sem recarregar e assim os botões aparecem sem que tenha de recarregar. Fora das fichas e da lista de desejos não desenha nada: a única coisa que faz no resto da loja é o redirecionamento de região.',
                 '– O GG.deals abre já filtrado pelo DRM da Microsoft Store, tal como os scripts da Steam, GOG e Epic fazem com o seu, e sem a classificação mínima aplicada por omissão que esconde parte das ofertas.',
-                '– O "(PC)" que a Microsoft acrescenta ao nome quando o mesmo jogo tem ficha de PC e de consola é removido, porque não faz parte do título e nenhum dos dois destinos o inclui.',
+                '– O "(PC)" ou o "- Windows" que a Microsoft acrescenta ao nome quando o mesmo jogo tem ficha de PC e de consola é removido, porque não faz parte do título e nenhum dos dois destinos o inclui.',
                 '– O GG.deals recebe o título completo, com a edição (e sem acentos, porque translitera o seu índice); o PCGamingWiki recebe o próprio jogo: sem sufixos de embalagem (Standard, Deluxe, Premium…) e, num DLC ou numa edição, pelo jogo base, que a Microsoft publica como o grupo de produto partilhado por todos os SKU de um mesmo jogo. Esse grupo só é usado se realmente aparecer dentro do título: às vezes é um nome interno ("Boost" em Devil May Cry 5 Special Edition) e procurar isso seria pior do que não mexer em nada. Os que são mesmo lançamentos à parte (Definitive, Anniversary, Special, Remastered) ficam como estão.',
                 'A preferência de país e idioma é guardada num cookie de xbox.com, para valer em toda a loja e não só no separador atual; o resto vai para localStorage. O único pedido externo é ao catálogo público da Microsoft, para saber o nome em inglês do jogo que está a ver: envia-se apenas o código de produto do URL, sem cookies nem sessão, e a resposta é guardada em localStorage. Não se envia nada a terceiros nem ao autor.'
             ]
@@ -399,7 +404,7 @@
                 '– Lista oferuje 21 wyselekcjonowanych ustawień regionalnych, wyłącznie kombinacje, które sklep naprawdę obsługuje.',
                 '– Na xbox.com ustawienia regionalne to pierwszy segment ścieżki (/pl-pl/), więc skrypt przepisuje tę część adresu, a resztę — łącznie z parametrami — zostawia bez zmian.',
                 '– Używa zamiany zamiast nowej nawigacji, więc nie zostawia dodatkowego wpisu w historii, a przycisk Wstecz działa normalnie.',
-                '– Nieprawidłowa zapisana wartość jest kasowana zamiast używana, żeby zły wpis nie wywołał pętli przekierowań.',
+                '– Nieprawidłowa zapisana wartość jest kasowana zamiast używana, żeby zły wpis nie wywołał pętli przekierowań. A jeśli sklep tuż po przekierowaniu odeśle cię do innych ustawień regionalnych, skrypt przez kilka sekund nie ponawia próby: dzięki temu strona, która ich nie przyjmuje, też nie przeładowuje się bez końca.',
                 '– „Zastosuj” zapisuje twój wybór i przekierowuje natychmiast, wraz z listą życzeń.',
                 '• Narzędzia na liście życzeń:',
                 '– Sortuj: według daty dodania, nazwy, ceny lub zniżki, z przyciskiem ↑/↓ dla porządku rosnącego lub malejącego.',
@@ -414,7 +419,7 @@
                 '– Przy przeskakiwaniu między stronami bez przeładowania to, co jest na ekranie, zmienia się z opóźnieniem; dopóki pokazywana gra nie zgadza się z tą z adresu, nic nie jest dodawane, żeby nigdy nie połączyć platformy jednej gry z nazwą innej.',
                 '– Skrypt ładuje się w całym sklepie, żeby wychwycić te przeskoki, skądkolwiek pochodzą (z katalogu, z wyszukiwania), bo Xbox zmienia strony bez przeładowania i dzięki temu przyciski pojawiają się bez przeładowywania przez ciebie. Poza stronami gier i listą życzeń nic nie rysuje: jedyne, co robi w reszcie sklepu, to przekierowanie regionu.',
                 '– GG.deals otwiera się już przefiltrowany po DRM Microsoft Store, tak samo jak skrypty Steam, GOG i Epic robią ze swoim, i bez domyślnego progu ocen sklepów, który ukrywa część ofert.',
-                '– Dopisek „(PC)”, który Microsoft dokleja do nazwy, gdy ta sama gra ma stronę pecetową i konsolową, jest usuwany, bo nie należy do tytułu i żaden z serwisów go nie stosuje.',
+                '– Dopisek „(PC)” lub „- Windows”, który Microsoft dokleja do nazwy, gdy ta sama gra ma stronę pecetową i konsolową, jest usuwany, bo nie należy do tytułu i żaden z serwisów go nie stosuje.',
                 '– GG.deals dostaje pełny tytuł wraz z edycją (i bez znaków diakrytycznych, bo transliteruje swój indeks); PCGamingWiki dostaje samą grę: bez dopisków edycji (Standard, Deluxe, Premium…), a przy DLC lub edycji — nazwę gry podstawowej, którą Microsoft publikuje jako grupę produktu wspólną dla wszystkich SKU jednej gry. Ta grupa jest używana tylko wtedy, gdy naprawdę występuje w tytule: bywa nazwą wewnętrzną ("Boost" przy Devil May Cry 5 Special Edition), a szukanie jej byłoby gorsze niż nierobienie niczego. Naprawdę osobne wydania (Definitive, Anniversary, Special, Remastered) zostają nietknięte.',
                 'Preferencja kraju i języka jest zapisywana w ciasteczku xbox.com, żeby obowiązywała w całym sklepie, a nie tylko w bieżącej karcie; reszta trafia do localStorage. Jedyne zapytanie na zewnątrz idzie do publicznego katalogu Microsoftu, żeby poznać angielską nazwę oglądanej gry: wysyłany jest wyłącznie identyfikator produktu z adresu, bez ciasteczek i bez sesji, a odpowiedź zapisywana jest w localStorage. Nic nie jest wysyłane do osób trzecich ani do autora.'
             ]
@@ -446,7 +451,7 @@
                 '– В списке 21 отобранная языковая версия — только те сочетания, которые магазин действительно поддерживает.',
                 '– На xbox.com язык и страна — это первый сегмент пути (/ru-ru/), поэтому скрипт переписывает именно эту часть адреса, а остальное — включая параметры — оставляет как есть.',
                 '– Используется замена, а не новый переход, поэтому лишней записи в истории не остаётся и кнопка «Назад» работает как обычно.',
-                '– Некорректное сохранённое значение удаляется, а не используется, чтобы неверная запись не вызвала цикл перенаправлений.',
+                '– Некорректное сохранённое значение удаляется, а не используется, чтобы неверная запись не вызвала цикл перенаправлений. А если сразу после перенаправления магазин возвращает вас на другие язык и страну, скрипт несколько секунд не повторяет попытку: так и страница, которая их не принимает, не будет перезагружаться бесконечно.',
                 '– «Применить» сохраняет ваш выбор и перенаправляет сразу же, вместе со списком желаемого.',
                 '• Инструменты в списке желаемого:',
                 '– Сортировка: по дате добавления, названию, цене или скидке, с кнопкой ↑/↓ для возрастания или убывания.',
@@ -461,7 +466,7 @@
                 '– При переходе с одной страницы на другую без перезагрузки то, что на экране, меняется не сразу; пока показанная игра не совпадёт с той, что в адресе, ничего не ставится, чтобы платформа одной игры никогда не соединилась с названием другой.',
                 '– Скрипт загружается во всём магазине, чтобы замечать эти переходы, откуда бы они ни шли (из каталога, из поиска), потому что Xbox меняет страницы без перезагрузки и так кнопки появляются без перезагрузки с вашей стороны. Вне страниц игр и списка желаемого он ничего не рисует: единственное, что он делает в остальном магазине, — перенаправление региона.',
                 '– GG.deals открывается уже отфильтрованным по DRM Microsoft Store, так же как скрипты для Steam, GOG и Epic делают со своим, и без минимального рейтинга магазинов по умолчанию, который скрывает часть предложений.',
-                '– «(PC)», который Microsoft добавляет к названию, когда у одной и той же игры есть страница для ПК и для консоли, убирается: это не часть заголовка, и ни один из двух сайтов его не использует.',
+                '– «(PC)» или «- Windows», который Microsoft добавляет к названию, когда у одной и той же игры есть страница для ПК и для консоли, убирается: это не часть заголовка, и ни один из двух сайтов его не использует.',
                 '– GG.deals получает полное название вместе с изданием (и без диакритики, потому что его индекс транслитерирует); PCGamingWiki получает саму игру: без суффиксов издания (Standard, Deluxe, Premium…), а для DLC или издания — название базовой игры, которое Microsoft публикует как группу продукта, общую для всех SKU одной игры. Эта группа берётся, только если она действительно встречается в названии: иногда это внутреннее имя ("Boost" у Devil May Cry 5 Special Edition), и искать его было бы хуже, чем не трогать ничего. Действительно отдельные издания (Definitive, Anniversary, Special, Remastered) остаются как есть.',
                 'Выбор страны и языка хранится в cookie домена xbox.com, чтобы действовать во всём магазине, а не только в текущей вкладке; остальное хранится в localStorage. Единственный внешний запрос идёт к публичному каталогу Microsoft, чтобы узнать английское название игры, которую вы смотрите: отправляется только код товара из адреса, без cookie и без сессии, а ответ сохраняется в localStorage. Ничего не отправляется ни третьим лицам, ни автору.'
             ]
@@ -493,7 +498,7 @@
                 '– Seçici, mağazanın gerçekten desteklediği kombinasyonlardan oluşan 21 seçilmiş yerel ayar sunar.',
                 '– xbox.com’da yerel ayar yolun ilk parçasıdır (/tr-tr/); betik adresin yalnızca o kısmını yeniden yazar, gerisini — sorgu parametreleri dâhil — olduğu gibi bırakır.',
                 '– Yeni bir gezinme yerine değiştirme kullanır; böylece geçmişte fazladan kayıt bırakmaz ve Geri düğmesi normal davranır.',
-                '– Geçersiz kaydedilmiş bir yerel ayar kullanılmak yerine silinir, böylece hatalı bir değer yönlendirme döngüsüne yol açamaz.',
+                '– Geçersiz kaydedilmiş bir yerel ayar kullanılmak yerine silinir, böylece hatalı bir değer yönlendirme döngüsüne yol açamaz. Mağaza sizi bir yönlendirmenin hemen ardından başka bir yerel ayara geri gönderirse, betik birkaç saniye boyunca ısrar etmez: böylece o yerel ayarı kabul etmeyen bir sayfa da durmadan yeniden yüklenmez.',
                 '– "Uygula" seçiminizi kaydeder ve istek listesi dâhil hemen yönlendirir.',
                 '• İstek listesi araçları:',
                 '– Sırala: eklenme tarihine, ada, fiyata veya indirime göre; artan ya da azalan için ↑/↓ düğmesiyle.',
@@ -508,7 +513,7 @@
                 '– Sayfalar arasında yeniden yükleme olmadan geçerken ekrandakinin değişmesi bir an alır; gösterilen oyun adrestekiyle örtüşene kadar hiçbir şey eklenmez, böylece bir oyunun platformu asla başka bir oyunun adıyla eşleşmez.',
                 '– Betik, bu geçişleri nereden gelirse gelsin (katalogdan, bir aramadan) fark edebilmek için mağazanın tamamında yüklenir; çünkü Xbox sayfayı yeniden yüklemeden değiştirir ve böylece düğmeler siz yenilemeden çıkar. Oyun sayfaları ve istek listesi dışında hiçbir şey çizmez: mağazanın geri kalanında yaptığı tek şey bölge yönlendirmesidir.',
                 '– GG.deals, Steam, GOG ve Epic betiklerinin kendi DRM’leriyle yaptığı gibi, Microsoft Store DRM’ine göre süzülmüş olarak açılır ve fırsatların bir kısmını gizleyen varsayılan asgari mağaza puanı olmadan gelir.',
-                '– Aynı oyunun hem PC hem konsol sayfası olduğunda Microsoft’un ada eklediği "(PC)" ibaresi kaldırılır; başlığın parçası değildir ve iki hedef site de bunu kullanmaz.',
+                '– Aynı oyunun hem PC hem konsol sayfası olduğunda Microsoft’un ada eklediği "(PC)" ya da "- Windows" ibaresi kaldırılır; başlığın parçası değildir ve iki hedef site de bunu kullanmaz.',
                 '– GG.deals tam başlığı, sürümüyle birlikte alır (ve aksansız, çünkü dizinini harf çevirisiyle tutar); PCGamingWiki oyunun kendisini alır: paketleme ekleri olmadan (Standard, Deluxe, Premium…) ve bir DLC ya da sürüm söz konusuysa ana oyunun adıyla — Microsoft bunu, aynı oyunun tüm SKU\'larının paylaştığı ürün grubu olarak yayımlar. Bu grup yalnızca gerçekten başlığın içinde geçiyorsa kullanılır: bazen dahili bir addır (Devil May Cry 5 Special Edition için "Boost") ve onu aramak hiçbir şey yapmamaktan kötü olurdu. Gerçekten ayrı çıkışlar (Definitive, Anniversary, Special, Remastered) olduğu gibi bırakılır.',
                 'Ülke/dil tercihi bir xbox.com çerezinde saklanır; böylece yalnızca açık sekmede değil, mağazanın tamamında geçerli olur. Gerisi localStorage’a yazılır. Tek dış istek, baktığınız oyunun İngilizce adını öğrenmek için Microsoft’un genel kataloğuna gider: yalnızca adresteki ürün kodu gönderilir, çerezsiz ve oturumsuz, ve yanıt localStorage’a kaydedilir. Üçüncü taraflara veya yazara hiçbir şey gönderilmez.'
             ]
@@ -540,7 +545,7 @@
                 '– 選択肢はストアが実際に対応している組み合わせだけを厳選した21のロケールです。',
                 '– xbox.com ではロケールがパスの最初の区切り（/ja-jp/）なので、スクリプトは URL のその部分だけを書き換え、残りはクエリパラメーターを含めてそのままにします。',
                 '– 新規の遷移ではなく置換を使うため、履歴に余分な項目を残さず、戻るボタンも通常どおり動きます。',
-                '– 保存された値が無効な場合は使わずに削除します。誤った値がリダイレクトのループを起こさないためです。',
+                '– 保存された値が無効な場合は使わずに削除します。誤った値がリダイレクトのループを起こさないためです。また、リダイレクトの直後にストアが別のロケールへ戻した場合は、数秒間は再試行しません。そのロケールを受け付けないページでも、再読み込みが延々と続くことはありません。',
                 '– 「適用」は選択を保存し、ウィッシュリストも含めて直ちにリダイレクトします。',
                 '• ウィッシュリストのツール:',
                 '– 並び替え: 追加日・名前・価格・割引で並べ替え。昇順／降順の ↑/↓ ボタン付き。',
@@ -555,7 +560,7 @@
                 '– 再読み込みなしでページ間を移動すると、画面の内容が切り替わるまで少し時間がかかります。表示中のゲームがアドレスのゲームと一致するまで何も付けないので、あるゲームのプラットフォームが別のゲームの名前と組み合わさることはありません。',
                 '– スクリプトはストア全体で読み込まれます。カタログからでも検索からでも、その移動を検知するためです。Xbox は再読み込みせずにページを切り替えるので、こうすることであなたが再読み込みしなくてもボタンが出ます。ゲームページとウィッシュリスト以外では何も描画せず、ストアの他の場所で行うのは地域リダイレクトだけです。',
                 '– GG.deals は Microsoft Store の DRM で絞り込んだ状態で開きます。Steam、GOG、Epic 向けのスクリプトがそれぞれの DRM で行っているのと同じで、セールの一部を隠してしまう既定のストア評価の下限も外してあります。',
-                '– 同じゲームに PC 版とコンソール版のページがあるとき Microsoft が名前に付ける「(PC)」は取り除きます。タイトルの一部ではなく、リンク先のどちらのサイトでも使われていないためです。',
+                '– 同じゲームに PC 版とコンソール版のページがあるとき Microsoft が名前に付ける「(PC)」や「- Windows」は取り除きます。タイトルの一部ではなく、リンク先のどちらのサイトでも使われていないためです。',
                 '– GG.deals にはエディション込みの完全なタイトルを渡します（索引が翻字されるためアクセント記号は外します）。PCGamingWiki にはゲーム本体を渡します。パッケージ表記（Standard、Deluxe、Premium…）を外し、DLC やエディションの場合はベースゲーム名で検索します。これは Microsoft が同一ゲームの全 SKU で共有する製品グループとして公開している値です。ただしその値がタイトルの中に実際に含まれている場合しか使いません。内部名のことがあり（Devil May Cry 5 Special Edition では「Boost」）、それで検索するのは何もしないより悪いからです。実際に別個の作品（Definitive、Anniversary、Special、Remastered）はそのままにします。',
                 '国・言語の設定は xbox.com の Cookie に保存されます。現在のタブだけでなくストア全体で有効にするためです。それ以外は localStorage に保存されます。外部への通信は、表示中のゲームの英語名を知るための Microsoft 公開カタログへの問い合わせだけです。送るのは URL にある製品コードのみで、Cookie もセッションも送らず、応答は localStorage に保存します。第三者にも作者にも何も送信しません。'
             ]
@@ -587,7 +592,7 @@
                 '– 선택기에는 상점이 실제로 지원하는 조합만 골라 담은 21개 로캘이 있습니다.',
                 '– xbox.com에서는 로캘이 경로의 첫 부분(/ko-kr/)이므로, 스크립트는 주소의 그 부분만 다시 쓰고 나머지는 쿼리 매개변수까지 그대로 둡니다.',
                 '– 새 이동 대신 치환을 사용하므로 기록에 항목이 더 남지 않고 뒤로 가기 버튼도 평소처럼 동작합니다.',
-                '– 저장된 값이 유효하지 않으면 사용하지 않고 지웁니다. 잘못된 값이 리디렉션 반복을 일으키지 않도록 하기 위해서입니다.',
+                '– 저장된 값이 유효하지 않으면 사용하지 않고 지웁니다. 잘못된 값이 리디렉션 반복을 일으키지 않도록 하기 위해서입니다. 또한 리디렉션 직후 상점이 다른 로캘로 되돌려 보내면 몇 초 동안은 다시 시도하지 않습니다. 그래서 그 로캘을 받아들이지 않는 페이지도 끝없이 새로고침되지 않습니다.',
                 '– "적용"은 선택을 저장하고 위시리스트를 포함해 즉시 리디렉션합니다.',
                 '• 위시리스트 도구:',
                 '– 정렬: 추가일, 이름, 가격 또는 할인 기준으로 정렬하며 오름차순·내림차순 ↑/↓ 버튼이 있습니다.',
@@ -602,7 +607,7 @@
                 '– 새로 고침 없이 페이지 사이를 이동하면 화면의 내용이 바뀌는 데 잠시 걸립니다. 화면의 게임이 주소의 게임과 일치할 때까지 아무것도 넣지 않으므로, 한 게임의 플랫폼이 다른 게임의 이름과 짝지어지는 일은 없습니다.',
                 '– 스크립트는 상점 전체에서 로드됩니다. 그 이동이 어디서 오든(카탈로그에서든 검색에서든) 알아차리기 위해서입니다. Xbox는 새로 고침 없이 페이지를 바꾸므로 이렇게 해야 사용자가 새로 고치지 않아도 버튼이 나타납니다. 게임 페이지와 위시리스트 밖에서는 아무것도 그리지 않으며, 상점의 나머지 부분에서 하는 일은 지역 리디렉션뿐입니다.',
                 '– GG.deals는 Microsoft Store DRM으로 이미 필터링된 상태로 열립니다. Steam, GOG, Epic용 스크립트가 각자의 DRM으로 하는 것과 같으며, 할인 일부를 가리는 기본 최소 상점 평점도 빼두었습니다.',
-                '– 같은 게임에 PC 페이지와 콘솔 페이지가 모두 있을 때 Microsoft가 이름에 붙이는 "(PC)"는 제거합니다. 제목의 일부가 아니고 두 대상 사이트 모두 사용하지 않기 때문입니다.',
+                '– 같은 게임에 PC 페이지와 콘솔 페이지가 모두 있을 때 Microsoft가 이름에 붙이는 "(PC)"나 "- Windows"는 제거합니다. 제목의 일부가 아니고 두 대상 사이트 모두 사용하지 않기 때문입니다.',
                 '– GG.deals에는 에디션을 포함한 전체 제목을 넘깁니다(색인을 음역하므로 발음 부호는 제거). PCGamingWiki에는 게임 자체를 넘깁니다. 패키지 접미사(Standard, Deluxe, Premium…)를 빼고, DLC나 에디션이면 기본 게임 이름으로 검색합니다. 이 이름은 Microsoft가 같은 게임의 모든 SKU가 공유하는 제품 그룹으로 공개하는 값입니다. 다만 그 값이 제목 안에 실제로 들어 있을 때만 씁니다. 내부 이름일 때가 있어서(Devil May Cry 5 Special Edition은 "Boost") 그걸로 검색하면 아무것도 안 하느니만 못하기 때문입니다. 정말 별개의 출시작(Definitive, Anniversary, Special, Remastered)은 그대로 둡니다.',
                 '국가·언어 설정은 xbox.com 쿠키에 저장됩니다. 현재 탭뿐 아니라 상점 전체에 적용되도록 하기 위해서입니다. 나머지는 localStorage에 저장됩니다. 외부로 나가는 유일한 요청은 보고 있는 게임의 영어 이름을 알아내기 위한 Microsoft 공개 카탈로그 요청입니다. 주소에 있는 제품 코드만 보내며 쿠키도 세션도 보내지 않고, 응답은 localStorage에 저장합니다. 제3자에게도 제작자에게도 아무것도 보내지 않습니다.'
             ]
@@ -634,7 +639,7 @@
                 '– 选择器提供 21 个精选区域设置，都是商店确实支持的组合。',
                 '– 在 xbox.com 上，区域设置是路径的第一段（/zh-cn/），所以脚本只重写网址的这一部分，其余内容（包括查询参数）原样保留。',
                 '– 采用替换而不是新的跳转，因此不会在历史记录中多留一条，后退按钮行为也正常。',
-                '– 保存的区域设置若无效会被清除而不是使用，以免错误的值导致重定向死循环。',
+                '– 保存的区域设置若无效会被清除而不是使用，以免错误的值导致重定向死循环。此外，如果刚重定向完商店又把你送回别的区域设置，脚本会在几秒内不再重试，这样即使某个页面不接受该区域设置，也不会无休止地刷新。',
                 '– “应用”会保存你的选择并立即重定向，愿望单也一并生效。',
                 '• 愿望单工具：',
                 '– 排序：按加入时间、名称、价格或折扣排序，并有 ↑/↓ 按钮切换升序或降序。',
@@ -649,7 +654,7 @@
                 '– 在不重新加载的情况下在页面之间跳转时，屏幕上的内容需要片刻才会更新；在显示的游戏与网址中的游戏一致之前不会添加任何东西，以免把一款游戏的平台和另一款游戏的名称配在一起。',
                 '– 脚本会在整个商店加载，以便无论跳转来自何处（目录或搜索）都能察觉，因为 Xbox 切换页面时不会重新加载，这样按钮无需你手动刷新就会出现。在游戏页面和愿望单之外它什么都不画：在商店其余部分唯一做的就是区域重定向。',
                 '– GG.deals 打开时已按 Microsoft Store 的 DRM 筛选，与 Steam、GOG 和 Epic 脚本对各自 DRM 的做法一致，并且去掉了默认的商店评分下限——那个下限会藏起一部分优惠。',
-                '– 当同一款游戏同时有 PC 和主机页面时，Microsoft 会在名称后加上“(PC)”，脚本会去掉它，因为它不属于标题，两个目标网站也都不带。',
+                '– 当同一款游戏同时有 PC 和主机页面时，Microsoft 会在名称后加上“(PC)”或“- Windows”，脚本会去掉它，因为它不属于标题，两个目标网站也都不带。',
                 '– GG.deals 收到含版本在内的完整标题（并去掉重音符号，因为它的索引会转写）；PCGamingWiki 收到游戏本体：去掉打包后缀（Standard、Deluxe、Premium…），若是 DLC 或版本则按其本体游戏搜索——这个名称由 Microsoft 作为同一款游戏所有 SKU 共享的产品分组发布。只有当该名称确实出现在标题里时才使用：它有时是内部代号（Devil May Cry 5 Special Edition 是 "Boost"），拿它去搜比什么都不做还糟。真正独立发行的版本（Definitive、Anniversary、Special、Remastered）保持原样。',
                 '国家/语言的偏好保存在 xbox.com 的 Cookie 中，这样才能在整个商店生效，而不只是当前标签页；其余设置保存在 localStorage。唯一的外部请求是向 Microsoft 的公开目录查询你正在浏览的游戏的英文名：只发送网址中的产品代码，不带 Cookie 也不带会话，响应保存在 localStorage。不会向第三方或作者发送任何数据。'
             ]
@@ -804,6 +809,34 @@
     // Locale destino (formato xx-YY) o '' si Auto/sin preferencia.
     function desiredLocale() { return readLocalePref(); }
 
+    // Freno contra el bucle que no sale de un valor guardado sino del sitio: si
+    // xbox.com devuelve la página a otro locale justo después de redirigir —con una
+    // redirección suya o con un replaceState, que también vuelve a pasar por
+    // route()—, cada carga pediría otra vez el mismo destino y la pestaña se
+    // recargaría sin fin, con el selector para volver a "Auto" fuera de alcance.
+    // Se apunta en sessionStorage (es de esta pestaña y sobrevive a la recarga) el
+    // último destino pedido; si se vuelve a pedir el mismo antes de
+    // REDIRECT_GUARD_MS, no se insiste y se avisa por consola. Cada intento frenado
+    // renueva la marca, así que mientras el sitio siga rebotando el freno sigue puesto.
+    const REDIRECT_GUARD_KEY = 'xbwl-redirect-guard';
+    const REDIRECT_GUARD_MS = 10000;
+    function redirectAllowed(target) {
+        const now = Date.now();
+        let prev = null;
+        try { prev = JSON.parse(sessionStorage.getItem(REDIRECT_GUARD_KEY) || 'null'); } catch (e) { prev = null; }
+        const again = !!prev && prev.target === target && now - prev.ts < REDIRECT_GUARD_MS;
+        const n = again ? (Number(prev.n) || 1) + 1 : 1;
+        try {
+            sessionStorage.setItem(REDIRECT_GUARD_KEY, JSON.stringify({ target, ts: now, n }));
+        } catch (e) { /* sin sessionStorage no hay freno: se redirige como siempre */ }
+        if (again) {
+            console.warn(`(xbwl): no redirijo otra vez a ${target}: ya se pidió hace `
+                + `${Math.round((now - prev.ts) / 1000)} s y la página volvió a otro locale `
+                + `(intento ${n}). ¿La tienda no admite ese locale aquí?`);
+        }
+        return !again;
+    }
+
     /**
      * Si hay preferencia explícita y el locale de la URL difiere, reemplaza el
      * segmento y redirige (sin historial). Con Auto ('') no fuerza nada. Aplica
@@ -822,7 +855,7 @@
         if (match[1].toLowerCase() === target.toLowerCase()) return;
 
         const newUrl = urlWithLocale(target);
-        if (location.href !== newUrl) window.location.replace(newUrl);
+        if (location.href !== newUrl && redirectAllowed(newUrl)) window.location.replace(newUrl);
     }
 
     // =============================================
@@ -841,12 +874,14 @@
     const ORD_ATTR = 'data-xbwl-ord';
     const TOOLBAR_ID = 'xbwl-toolbar';
     const STYLES_ID = 'xbwl-styles';
-    const SCRIPT_VERSION = '2.7.4'; // sincronizar con @version
+    const SCRIPT_VERSION = '2.7.5'; // sincronizar con @version
     const SETTINGS_KEY = 'xbwl-settings';
     const SORTS = ['added', 'name', 'price', 'discount'];
     const SORT_LABELS = { added: t.added, name: t.name, price: t.price, discount: t.discount };
 
     let settings = loadSettings();
+    // Queries cuya vista (wlsort/wldir/wldisc) ya se aplicó: ver initWishlist().
+    const urlViewsSeen = new Set();
     // Contador de navegación de la lista de deseos, gemelo del de las fichas: al
     // cargarse en toda la tienda, entrar y salir del wishlist varias veces deja
     // esperas de hasta 25 s solapadas, y sin token la vieja terminaría pintando
@@ -863,6 +898,11 @@
             const raw = localStorage.getItem(SETTINGS_KEY);
             const parsed = raw ? JSON.parse(raw) : null;
             if (parsed && typeof parsed === 'object') {
+                // Con "Recordar" desmarcado solo se conserva esa casilla: orden y
+                // filtros vuelven a los de por defecto. Al desmarcarla se guarda el
+                // estado de ese momento, y sin esto se reaplicaba en cada visita,
+                // congelado, justo lo contrario de no recordar.
+                if (parsed.remember === false) return Object.assign(def, { remember: false });
                 return Object.assign(def, parsed, {
                     sort: SORTS.includes(parsed.sort) ? parsed.sort : 'added',
                     dir: parsed.dir === 'desc' ? 'desc' : 'asc',
@@ -890,7 +930,10 @@
         };
     }
     function buildShareUrl() {
-        const p = new URLSearchParams();
+        const p = new URLSearchParams(location.search);
+        // Conservar params ajenos, igual que el gemelo de Microsoft Store: el enlace
+        // copiado no debe perder nada de la página que no sea del script.
+        p.delete('wlsort'); p.delete('wldir'); p.delete('wldisc');
         if (settings.sort && settings.sort !== 'added') p.set('wlsort', settings.sort);
         if (settings.dir && settings.dir !== 'asc') p.set('wldir', settings.dir);
         if (settings.onlyDiscount) p.set('wldisc', '1');
@@ -913,8 +956,11 @@
             else s = s.replace(/\./g, '').replace(',', '.');
         } else if (lastComma >= 0) {
             s = (s.length - 1 - lastComma === 3) ? s.replace(/,/g, '') : s.replace(',', '.');
-        } else if (s.indexOf('.') !== lastDot) {
-            s = s.replace(/\./g, '');   // 1.234.567: varios puntos, solo miles
+        } else if (lastDot >= 0 && (s.indexOf('.') !== lastDot || s.length - 1 - lastDot === 3)) {
+            // Punto de miles: varios (1.234.567) o uno solo con tres cifras detrás,
+            // como «CLP$ 12.999» —moneda sin decimales—, que si no se leía 12.999.
+            // Con una o dos cifras («19.99») sigue siendo decimal.
+            s = s.replace(/\./g, '');
         }
         const n = parseFloat(s);
         return isNaN(n) ? null : n;
@@ -940,7 +986,14 @@
     function tagOriginalOrder(items) {
         items.forEach((el, i) => { if (el.getAttribute(ORD_ATTR) == null) el.setAttribute(ORD_ATTR, String(i)); });
     }
-    function priceCmp(a, b) { const x = a == null ? Infinity : a, y = b == null ? Infinity : b; return x - y; }
+    // Dos sin precio son Infinity los dos, y Infinity - Infinity da NaN: el sort
+    // quedaba a merced del motor. Que vayan al final en los dos sentidos lo decide
+    // apply(), antes de aplicar la dirección.
+    function priceCmp(a, b) {
+        const x = a == null ? Infinity : a, y = b == null ? Infinity : b;
+        if (x === y) return 0;
+        return x - y;
+    }
 
     function apply() {
         const list = getListEl();
@@ -959,6 +1012,11 @@
             const mul = settings.dir === 'desc' ? -1 : 1;
             const rows = items.map((el) => ({ el, d: extract(el) }));
             rows.sort((a, b) => {
+                // Sin precio, siempre al final, también en ↓: no es "el más caro", es
+                // que no hay cifra que ordenar. Por eso se resuelve antes de `mul`.
+                if (settings.sort === 'price' && (a.d.price == null) !== (b.d.price == null)) {
+                    return a.d.price == null ? 1 : -1;
+                }
                 let c = 0;
                 if (settings.sort === 'name') c = a.d.name.localeCompare(b.d.name, undefined, { sensitivity: 'base' });
                 else if (settings.sort === 'price') c = priceCmp(a.d.price, b.d.price);
@@ -1540,12 +1598,19 @@
         const ok = await waitForItems(25000);
         if (!ok || token !== wishlistNav || !isWishlist()) return;
 
-        const fromUrl = readUrlView();
-        if (fromUrl) {
-            settings.sort = fromUrl.sort;
-            settings.dir = fromUrl.dir;
-            settings.onlyDiscount = fromUrl.onlyDiscount;
-            if (settings.remember !== false) saveSettings();
+        // La vista de la URL se aplica una sola vez por cada query distinta. route()
+        // vuelve a entrar con cada pushState/replaceState/popstate, y reaplicarla ahí
+        // pisaba lo que el usuario hubiera elegido después en la barra —y lo
+        // guardaba—, con el desplegable enseñando todavía su elección.
+        if (!urlViewsSeen.has(location.search)) {
+            urlViewsSeen.add(location.search);
+            const fromUrl = readUrlView();
+            if (fromUrl) {
+                settings.sort = fromUrl.sort;
+                settings.dir = fromUrl.dir;
+                settings.onlyDiscount = fromUrl.onlyDiscount;
+                if (settings.remember !== false) saveSettings();
+            }
         }
         ensureToolbar();
         apply();
@@ -1620,6 +1685,11 @@
     const CATALOG_CACHE_TTL = 30 * 24 * 60 * 60 * 1000;   // 30 días
     const CATALOG_CACHE_MAX = 200;                        // entradas, para no crecer sin fin
     const CATALOG_TIMEOUT_MS = 8000;
+    // La caché de antes de 2.7.0, sin groupName. Al pasar a -v2 quedó huérfana:
+    // nadie la lee ni la poda. Se borra una vez al cargar; sobre una clave que ya
+    // no existe, removeItem no hace nada.
+    const CATALOG_CACHE_KEY_V1 = 'xbx-catalog-cache';
+    try { localStorage.removeItem(CATALOG_CACHE_KEY_V1); } catch (e) { /* noop */ }
 
     const LINKS_ID = 'xbx-external-links';
     const LINKS_STYLES_ID = 'xbx-external-styles';
@@ -1643,10 +1713,14 @@
 
     const TRADEMARK_REGEX = /[™®©]/g;
     // Marcador de plataforma que Microsoft cuelga del nombre cuando el mismo juego
-    // tiene ficha de PC y de consola ("The Elder Scrolls V: Skyrim Special Edition
-    // (PC)"). No es parte del nombre y ninguna de las dos webs destino lo lleva.
-    // Acotado a pc/windows para no tocar títulos con paréntesis de verdad ("Fez (2012)").
-    const PLATFORM_TAG_REGEX = /\s*[([](?:pc|windows(?:\s*1[01])?)[)\]]\s*$/i;
+    // tiene ficha de PC y de consola. No es parte del nombre y ninguna de las dos
+    // webs destino lo lleva. Dos formas: entre paréntesis ("The Elder Scrolls V:
+    // Skyrim Special Edition (PC)") y con guion ("Roblox - Windows", el id
+    // 9PMF91N3LZ3M). La del guion se vio en el gemelo de Microsoft Store, pero el
+    // título sale del mismo catálogo por el mismo Big ID, así que puede llegar aquí
+    // igual; es la misma regex de allí. Acotada a pc/windows para no tocar títulos
+    // con paréntesis de verdad ("Fez (2012)").
+    const PLATFORM_TAG_REGEX = /\s*(?:[([](?:pc|windows(?:\s*1[01])?)[)\]]|[-–—]\s*(?:pc|windows(?:\s*1[01])?))\s*$/i;
     // Sufijos de edición que son solo empaquetado del mismo juego: PCGamingWiki no
     // tiene página para ellos, documenta el juego base. Se quitan SOLO estos.
     // "Definitive", "Anniversary", "Special", "Remastered" y "Game of the Year" NO
